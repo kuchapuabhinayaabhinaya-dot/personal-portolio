@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of K Abhinaya — B.Tech CSE (AI & ML) 2nd Year student at Kuppam Engineering College and aspiring software developer skilled in C and Python." />
+  <meta name="theme-color" content="#060814" />
+  <title>K Abhinaya | Student &amp; Aspiring Software Developer</title>
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+
+  <!-- Apply saved theme before paint to avoid flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient background layers -->
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-purple"></div>
+    <div class="orb orb-cyan"></div>
+    <div class="orb orb-indigo"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="K Abhinaya Home">
+        <span class="brand-mark">&lt;KA /&gt;</span>
+        <span class="brand-name">K Abhinaya</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to light mode"
+          title="Toggle dark / light mode"
+        >
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE (AI &amp; ML) &middot; 2nd Year</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">K Abhinaya</span>
+          </h1>
+
+          <p class="hero-subtitle" aria-live="polite">
+            <span class="typed-prefix">I&rsquo;m a </span>
+            <span class="typed-text" id="typedText">Student &amp; Aspiring Software Developer</span>
+            <span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description">
+            Computer Science &amp; Engineering (Artificial Intelligence &amp; Machine Learning) student at
+            <strong>Kuppam Engineering College</strong>, passionate about learning modern technologies,
+            sharpening my skills in <strong>C</strong> and <strong>Python</strong>, and working toward
+            becoming a skilled software developer.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a
+              href="https://github.com/kuchapuabhinayaabhinaya-dot"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="Visit K Abhinaya on GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/kuchapu%20abhinaya%20Abhinaya-7578b5455"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="Visit K Abhinaya on LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href="mailto:kuchapuabhinayaabhinaya@gmail.com"
+              class="social-pill"
+              aria-label="Send an email to K Abhinaya"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="visual-card glass-card">
+            <div class="avatar-frame">
+              <img
+                src="images/profile-avatar.svg"
+                alt="Stylized KA monogram avatar for K Abhinaya"
+                width="400"
+                height="400"
+                class="avatar-img"
+              />
+              <span class="floating-chip chip-top-left">C</span>
+              <span class="floating-chip chip-top-right">Python</span>
+              <span class="floating-chip chip-bottom-left">AI &amp; ML</span>
+              <span class="floating-chip chip-bottom-right">Class of 2029</span>
+            </div>
+
+            <div class="code-card" aria-label="Developer profile summary">
+              <div class="code-header">
+                <span class="dot dot-red" aria-hidden="true"></span>
+                <span class="dot dot-yellow" aria-hidden="true"></span>
+                <span class="dot dot-green" aria-hidden="true"></span>
+                <span class="code-filename">profile.py</span>
+              </div>
+              <pre class="code-body"><code><span class="tok-var">student</span> = {
+  <span class="tok-key">"name"</span>: <span class="tok-str">"K Abhinaya"</span>,
+  <span class="tok-key">"degree"</span>: <span class="tok-str">"B.Tech CSE (AI &amp; ML)"</span>,
+  <span class="tok-key">"year"</span>: <span class="tok-str">"2nd Year"</span>,
+  <span class="tok-key">"graduation"</span>: <span class="tok-num">2029</span>,
+  <span class="tok-key">"skills"</span>: [<span class="tok-str">"C"</span>, <span class="tok-str">"Python"</span>]
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Curious Mind, <span class="gradient-text">Steady Growth</span></h2>
+          <p class="section-subtitle">
+            Building a strong foundation in computer science, programming, and modern software development.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio glass-card reveal">
+            <h3>Hello! I&rsquo;m K Abhinaya.</h3>
+            <p>
+              I am passionate about learning new things, exploring modern technologies, improving my
+              programming skills, and building my knowledge. My goal is to become a skilled software developer.
+            </p>
+            <p>
+              Currently in my <strong>2nd year of B.Tech in Computer Science &amp; Engineering
+              (Artificial Intelligence &amp; Machine Learning)</strong> at
+              <strong>Kuppam Engineering College</strong>, I am focusing on strengthening my core
+              fundamentals in <strong>C</strong> and <strong>Python</strong> while gradually exploring
+              the tools and technologies that power modern software.
+            </p>
+
+            <div class="pillar-grid">
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">01</span>
+                <div>
+                  <h4>Continuous Learning</h4>
+                  <p>Always curious to understand new concepts from first principles.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">02</span>
+                <div>
+                  <h4>Modern Technologies</h4>
+                  <p>Exploring AI, machine learning, and contemporary web foundations.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">03</span>
+                <div>
+                  <h4>Programming Fluency</h4>
+                  <p>Practicing clean logic and problem-solving in C and Python.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon" aria-hidden="true">04</span>
+                <div>
+                  <h4>Career Goal</h4>
+                  <p>Growing step by step into a skilled, reliable software developer.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-details glass-card reveal reveal-delay-1" aria-label="Personal details">
+            <h3 class="details-title">Profile Snapshot</h3>
+            <dl class="details-list">
+              <div class="detail-row">
+                <dt>Name</dt>
+                <dd>K Abhinaya</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Role</dt>
+                <dd>Student | Aspiring Software Developer</dd>
+              </div>
+              <div class="detail-row">
+                <dt>College</dt>
+                <dd>Kuppam Engineering College</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Degree</dt>
+                <dd>B.Tech CSE (AI &amp; ML)</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Current Year</dt>
+                <dd>2nd Year</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Graduation</dt>
+                <dd>2029 (Expected)</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Core Skills</dt>
+                <dd>C, Python</dd>
+              </div>
+            </dl>
+
+            <div class="details-actions">
+              <a href="#contact" class="btn btn-primary btn-block">Get In Touch</a>
+              <a
+                href="https://github.com/kuchapuabhinayaabhinaya-dot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-block"
+              >
+                View GitHub Profile
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Skills</span>
+          <h2 class="section-title">Programming <span class="gradient-text">Toolkit</span></h2>
+          <p class="section-subtitle">
+            The core languages I currently work with, alongside the technologies I am actively exploring.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- C Programming Card -->
+          <article class="skill-card glass-card interactive-card reveal">
+            <div class="skill-glow" aria-hidden="true"></div>
+            <div class="skill-top">
+              <div class="skill-badge badge-purple" aria-hidden="true">
+                <span>C</span>
+              </div>
+              <span class="skill-tag">Core Skill</span>
+            </div>
+            <h3>C Programming</h3>
+            <p>
+              Building a strong foundation in structured programming, logic building, memory concepts,
+              control flow, functions, arrays, and problem-solving fundamentals.
+            </p>
+            <div class="skill-topics">
+              <span>Syntax &amp; Logic</span>
+              <span>Functions</span>
+              <span>Arrays &amp; Strings</span>
+              <span>Pointers</span>
+            </div>
+            <div class="skill-status">
+              <div class="skill-status-label">
+                <span>Status</span>
+                <span class="accent-purple">Actively Practicing</span>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-bar progress-purple"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Python Card -->
+          <article class="skill-card glass-card interactive-card reveal reveal-delay-1">
+            <div class="skill-glow" aria-hidden="true"></div>
+            <div class="skill-top">
+              <div class="skill-badge badge-cyan" aria-hidden="true">
+                <span>Py</span>
+              </div>
+              <span class="skill-tag tag-cyan">Core Skill</span>
+            </div>
+            <h3>Python</h3>
+            <p>
+              Developing readable, expressive code while preparing for deeper coursework in
+              Artificial Intelligence, Machine Learning, and practical software development.
+            </p>
+            <div class="skill-topics">
+              <span>Core Python</span>
+              <span>Data Structures</span>
+              <span>Problem Solving</span>
+              <span>AI &amp; ML Path</span>
+            </div>
+            <div class="skill-status">
+              <div class="skill-status-label">
+                <span>Status</span>
+                <span class="accent-cyan">Actively Practicing</span>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-bar progress-cyan"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Currently Exploring Row -->
+        <div class="exploring-panel glass-card reveal">
+          <div class="exploring-header">
+            <h3>Currently Exploring &amp; Studying</h3>
+            <p>Technologies encountered through my B.Tech curriculum and personal learning journey.</p>
+          </div>
+          <div class="exploring-chips">
+            <div class="tech-chip">
+              <span class="chip-dot dot-cyan" aria-hidden="true"></span>
+              <span>Artificial Intelligence &amp; ML</span>
+              <small>Degree Focus</small>
+            </div>
+            <div class="tech-chip">
+              <span class="chip-dot dot-purple" aria-hidden="true"></span>
+              <span>HTML5</span>
+              <small>Used in this site</small>
+            </div>
+            <div class="tech-chip">
+              <span class="chip-dot dot-purple" aria-hidden="true"></span>
+              <span>CSS3</span>
+              <small>Used in this site</small>
+            </div>
+            <div class="tech-chip">
+              <span class="chip-dot dot-purple" aria-hidden="true"></span>
+              <span>Vanilla JavaScript</span>
+              <small>Used in this site</small>
+            </div>
+            <div class="tech-chip">
+              <span class="chip-dot dot-cyan" aria-hidden="true"></span>
+              <span>Git &amp; GitHub</span>
+              <small>Exploring</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Project <span class="gradient-text">Showcase</span></h2>
+          <p class="section-subtitle">
+            An honest snapshot of my work so far. As I build new C, Python, and AI/ML projects,
+            they will be showcased right here and published on GitHub.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+          <button type="button" class="filter-btn" data-filter="c" role="tab" aria-selected="false">C</button>
+          <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false">Python</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Factual Live Project: This Portfolio Website -->
+          <article class="project-card glass-card interactive-card reveal" data-category="web">
+            <div class="project-media">
+              <img
+                src="images/portfolio-preview.svg"
+                alt="Preview illustration of K Abhinaya's personal portfolio website"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+              <span class="project-status status-live">Live Now</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                My responsive personal portfolio showcasing my background, education, and programming
+                journey with dark/light mode, smooth animations, and accessible navigation.
+              </p>
+              <div class="project-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="#home" class="btn btn-primary btn-sm">View Site</a>
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm"
+                  data-modal-title="Personal Portfolio Website"
+                  data-modal-status="Live Now"
+                  data-modal-desc="This website was created to introduce who I am, share my B.Tech CSE (AI & ML) academic background at Kuppam Engineering College, and serve as a growing home for my future C, Python, and AI/ML projects. Built with semantic HTML5, modern CSS3 (including custom properties and dark/light theming), and Vanilla JavaScript."
+                  data-modal-tags="HTML5,CSS3,Vanilla JavaScript,Responsive Design"
+                  data-modal-link="https://github.com/kuchapuabhinayaabhinaya-dot"
+                  data-modal-link-label="Visit GitHub"
+                >
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Honest Upcoming Slot: C Project -->
+          <article class="project-card glass-card interactive-card reveal reveal-delay-1" data-category="c">
+            <div class="project-media placeholder-media placeholder-purple">
+              <div class="placeholder-content">
+                <span class="placeholder-symbol" aria-hidden="true">{ C }</span>
+                <span class="placeholder-caption">Future Project Slot</span>
+              </div>
+              <span class="project-status status-soon">Coming Soon</span>
+            </div>
+            <div class="project-body">
+              <h3>C Programming Project</h3>
+              <p>
+                Reserved for my upcoming C programming project focused on core problem-solving,
+                structured logic, and hands-on practice. No fake project listed &mdash; updates coming soon.
+              </p>
+              <div class="project-tags">
+                <span>C</span>
+                <span>In Progress</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm"
+                  data-modal-title="Upcoming C Programming Project"
+                  data-modal-status="Coming Soon"
+                  data-modal-desc="I am currently building my foundation in C programming as part of my 2nd year B.Tech CSE (AI & ML) journey. Rather than inventing a placeholder achievement, this space is genuinely reserved for my first published C project on GitHub."
+                  data-modal-tags="C,Logic Building,Problem Solving"
+                  data-modal-link="https://github.com/kuchapuabhinayaabhinaya-dot"
+                  data-modal-link-label="Follow on GitHub"
+                >
+                  Learn More
+                </button>
+                <a
+                  href="https://github.com/kuchapuabhinayaabhinaya-dot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm"
+                >
+                  GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Honest Upcoming Slot: Python Project -->
+          <article class="project-card glass-card interactive-card reveal reveal-delay-2" data-category="python">
+            <div class="project-media placeholder-media placeholder-cyan">
+              <div class="placeholder-content">
+                <span class="placeholder-symbol" aria-hidden="true">def():</span>
+                <span class="placeholder-caption">Future Project Slot</span>
+              </div>
+              <span class="project-status status-soon">Coming Soon</span>
+            </div>
+            <div class="project-body">
+              <h3>Python &amp; AI/ML Project</h3>
+              <p>
+                Reserved for upcoming Python scripts and Artificial Intelligence &amp; Machine Learning
+                explorations as I progress through my degree. Check my GitHub for future releases.
+              </p>
+              <div class="project-tags">
+                <span>Python</span>
+                <span>AI &amp; ML</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm"
+                  data-modal-title="Upcoming Python & AI/ML Project"
+                  data-modal-status="Coming Soon"
+                  data-modal-desc="This slot is intentionally left honest and ready for my upcoming Python and AI/ML projects as I continue learning in my B.Tech CSE (Artificial Intelligence & Machine Learning) program."
+                  data-modal-tags="Python,AI & ML,Future Release"
+                  data-modal-link="https://github.com/kuchapuabhinayaabhinaya-dot"
+                  data-modal-link-label="Follow on GitHub"
+                >
+                  Learn More
+                </button>
+                <a
+                  href="https://github.com/kuchapuabhinayaabhinaya-dot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost btn-sm"
+                >
+                  GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-cta glass-card reveal">
+          <div>
+            <h3>More Projects Are on the Way</h3>
+            <p>I&rsquo;m actively learning and preparing to share upcoming code repositories on GitHub.</p>
+          </div>
+          <a
+            href="https://github.com/kuchapuabhinayaabhinaya-dot"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+            </svg>
+            <span>Visit My GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic <span class="gradient-text">Timeline</span></h2>
+          <p class="section-subtitle">
+            My current academic path and ongoing commitment to mastering software development fundamentals.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-node node-purple" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">Current &middot; 2nd Year</span>
+                <span class="timeline-badge">Expected Graduation: 2029</span>
+              </div>
+              <h3>B.Tech in Computer Science &amp; Engineering</h3>
+              <p class="timeline-specialization">Specialization: Artificial Intelligence &amp; Machine Learning</p>
+              <p class="timeline-institution">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span>Kuppam Engineering College</span>
+              </p>
+              <p class="timeline-desc">
+                Pursuing my undergraduate degree with a focus on computer science fundamentals,
+                programming in C and Python, and building a strong foundation in AI &amp; ML.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-node node-cyan" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">Ongoing</span>
+                <span class="timeline-badge badge-outline-cyan">Self-Directed Learning</span>
+              </div>
+              <h3>Continuous Skill Development</h3>
+              <p class="timeline-specialization">Modern Technologies &amp; Software Engineering Foundations</p>
+              <p class="timeline-desc">
+                Dedicating time outside coursework to exploring modern tools, improving problem-solving
+                skills, learning web fundamentals (HTML5, CSS3, JavaScript), and preparing to ship real projects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let&rsquo;s <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">
+            I&rsquo;m always glad to connect with fellow students, mentors, and developers.
+            Feel free to reach out via email, GitHub, LinkedIn, or the form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card glass-card">
+              <div class="contact-icon icon-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-text">
+                <span class="contact-label">Email</span>
+                <a href="mailto:kuchapuabhinayaabhinaya@gmail.com" class="contact-value">
+                  kuchapuabhinayaabhinaya@gmail.com
+                </a>
+              </div>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copyEmailBtn"
+                data-copy="kuchapuabhinayaabhinaya@gmail.com"
+                aria-label="Copy email address"
+                title="Copy email address"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card glass-card">
+              <div class="contact-icon icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="contact-text">
+                <span class="contact-label">College</span>
+                <span class="contact-value">Kuppam Engineering College</span>
+              </div>
+            </div>
+
+            <div class="social-buttons-grid">
+              <a
+                href="https://github.com/kuchapuabhinayaabhinaya-dot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline social-action-btn"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+                </svg>
+                <span>GitHub Profile</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/kuchapu%20abhinaya%20Abhinaya-7578b5455"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline social-action-btn"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+                </svg>
+                <span>LinkedIn Profile</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal reveal-delay-1" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <p class="form-hint">Submitting opens your default email app with your message pre-filled.</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="Enter your name" required autocomplete="name" />
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Your Email</label>
+                <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required autocomplete="email" />
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="What would you like to talk about?" required />
+              <span class="field-error" id="subjectError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-block">
+                <span>Open in Email App</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <button type="button" class="btn btn-outline btn-block" id="copyMessageBtn">
+                Copy Message Draft
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="brand-mark">&lt;KA /&gt;</span>
+        <p>K Abhinaya &middot; B.Tech CSE (AI &amp; ML), Kuppam Engineering College</p>
+      </div>
+
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> K Abhinaya. All rights reserved.</p>
+        <p class="footer-credit">Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-content glass-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="modal-status" id="modalStatus">Status</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div class="project-tags" id="modalTags"></div>
+      <div class="modal-actions">
+        <a id="modalLink" href="https://github.com/kuchapuabhinayaabhinaya-dot" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Visit GitHub
+        </a>
+        <button type="button" class="btn btn-outline" id="modalDismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
